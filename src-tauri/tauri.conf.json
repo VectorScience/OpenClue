@@ -1,0 +1,40 @@
+{
+  "productName": "OpenClue",
+  "version": "0.1.0",
+  "identifier": "app.openclue.desktop",
+  "build": {
+    "frontendDist": "../dist",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm run dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "OpenClue",
+        "width": 490,
+        "height": 700,
+        "minWidth": 410,
+        "minHeight": 510,
+        "alwaysOnTop": true
+      }
+    ],
+    "security": {
+      "capabilities": [
+        {
+          "identifier": "main",
+          "windows": [
+            "main"
+          ],
+          "permissions": [
+            "core:event:default"
+          ]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": []
+  }
+}
